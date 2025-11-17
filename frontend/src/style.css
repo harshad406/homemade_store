@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #fdf6ff;
+}
+
+/* Navbar */
+.navbar {
+  background: #ffdefa;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Buttons */
+.btn {
+  background: #ff7ac4;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 8px;
+}
+.btn:hover {
+  background: #ff4a9e;
+}
